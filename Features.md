@@ -63,7 +63,7 @@ Here you can view your badges (if you have PIL) for worldcommunitygrid.org, and 
   1. Sum of tasks that are waiting to be computed (12.5 %)
 
 [[images/runtime_wuprop.png]]
-This only shows up if you have told boinc.py about your wuprop account (if you have one). The display is similar to the above. On the above picture we can see that "FightAIDS@Home", "Go Fight Against Malaria" and "Say No to Schistosoma" are really close to passing the 100 hours line.
+This only shows up if you have told boinc.py about your wuprop account (if you have one). The display is similar to the above and shows the badge progress both in number of projects and number of hours. Depending on the number of projects you have, you may need to zoom to view the x-axis!
 
 [[images/timestats.png]]
-In addition, there are some plots that are based on files in your boinc directory, example above shows the state of "power" (was your computer on?), "network" (was you computer connected to the internett) and "processor" (was boinc actually running and doing work).
+In addition, there are some plots that are based on files in your boinc directory, example above shows the state of "Power" (was your computer on?), "Network" (was you computer connected to the internett) and "Processor" (was boinc actually running and doing work).
